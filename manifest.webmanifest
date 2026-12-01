@@ -1,0 +1,16 @@
+{
+  "name": "Pizarra de Póker",
+  "short_name": "Póker",
+  "description": "Herramienta de estudio de póker: equity, pot odds, outs y rangos para Hold'em y PLO5. +18.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#04301D",
+  "theme_color": "#04301D",
+  "icons": [
+    { "src": "icons/icono-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icono-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icono-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
